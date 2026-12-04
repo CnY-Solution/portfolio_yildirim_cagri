@@ -1,47 +1,56 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-03T07:55:36Z",
+  "collectedAt": "2026-12-04T15:07:47Z",
   "sources": [
     {
       "id": "cert-fr",
       "name": "CERT-FR",
       "url": "https://cert.cyber.gouv.fr/alerte/",
-      "lastSuccessAt": "2026-12-03T07:55:36Z",
+      "lastSuccessAt": "2026-12-04T15:07:47Z",
       "status": "ok"
     },
     {
       "id": "cnil",
       "name": "CNIL",
       "url": "https://www.cnil.fr/fr/actualite",
-      "lastSuccessAt": "2026-12-03T07:55:36Z",
+      "lastSuccessAt": "2026-12-04T15:07:47Z",
       "status": "ok"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare — blog technique",
       "url": "https://blog.cloudflare.com/fr-fr/",
-      "lastSuccessAt": "2026-12-03T07:55:36Z",
+      "lastSuccessAt": "2026-12-04T15:07:47Z",
       "status": "ok"
     }
   ],
   "articles": [
     {
+      "id": "7c19fb424ecb3fcc",
+      "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "sourceId": "cnil",
+      "category": "IA et données",
+      "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
+    },
+    {
+      "id": "212a70c506d2ffcc",
+      "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+      "url": "https://www.cnil.fr/fr/air2026",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "sourceId": "cnil",
+      "category": "IA et données",
+      "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
+    },
+    {
       "id": "b2386849d95cb0f7",
-      "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+      "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
       "publishedAt": "2026-12-02T00:00:00Z",
       "sourceId": "cert-fr",
       "category": "Cybersécurité",
       "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
-    },
-    {
-      "id": "06f24909c5a66fc7",
-      "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-      "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-      "publishedAt": "2026-11-27T12:00:00Z",
-      "sourceId": "cnil",
-      "category": "IA et données",
-      "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
     },
     {
       "id": "5fffd895f9463286",
@@ -51,15 +60,6 @@
       "sourceId": "cloudflare",
       "category": "Cloud et réseaux",
       "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
-    },
-    {
-      "id": "0322eed9ffd6c289",
-      "title": "IA et éducation : une résolution mondiale pour la protection des données",
-      "url": "https://www.cnil.fr/fr/gpa-ia-education",
-      "publishedAt": "2026-11-20T12:00:00Z",
-      "sourceId": "cnil",
-      "category": "IA et données",
-      "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
     },
     {
       "id": "8a626a9260468ecd",
