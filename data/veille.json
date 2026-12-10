@@ -1,30 +1,57 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-09T21:26:33Z",
+  "collectedAt": "2026-12-10T23:12:59Z",
   "sources": [
     {
       "id": "cert-fr",
       "name": "CERT-FR",
       "url": "https://cert.cyber.gouv.fr/alerte/",
-      "lastSuccessAt": "2026-12-09T21:26:33Z",
+      "lastSuccessAt": "2026-12-10T23:12:59Z",
       "status": "ok"
     },
     {
       "id": "cnil",
       "name": "CNIL",
       "url": "https://www.cnil.fr/fr/actualite",
-      "lastSuccessAt": "2026-12-09T21:26:33Z",
+      "lastSuccessAt": "2026-12-10T23:12:59Z",
       "status": "ok"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare — blog technique",
       "url": "https://blog.cloudflare.com/fr-fr/",
-      "lastSuccessAt": "2026-12-09T21:26:33Z",
+      "lastSuccessAt": "2026-12-10T23:12:59Z",
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "183154b01cce3ecb",
+      "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+      "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "sourceId": "cnil",
+      "category": "IA et données",
+      "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
+    },
+    {
+      "id": "d47ec8546c62bd80",
+      "title": "Le retrait forcé de 1.1.1.1 par Cloudflare en Belgique",
+      "url": "https://blog.cloudflare.com/fr-fr/1111-withdrawal-from-belgium/",
+      "publishedAt": "2026-12-10T11:25:22Z",
+      "sourceId": "cloudflare",
+      "category": "Cloud et réseaux",
+      "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
+    },
+    {
+      "id": "cb5048d610272e6a",
+      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "sourceId": "cert-fr",
+      "category": "Cybersécurité",
+      "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
+    },
     {
       "id": "e1e9e046dc928694",
       "title": "Project Quantum Leap : Cloudflare passera intégralement au post-quantique en 2027",
@@ -35,19 +62,10 @@
       "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
     },
     {
-      "id": "daed721da8c31360",
-      "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "id": "1c428a7480d22b1b",
+      "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "sourceId": "cert-fr",
-      "category": "Cybersécurité",
-      "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
-    },
-    {
-      "id": "6f43a8dc7afefce6",
-      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-      "publishedAt": "2026-12-07T00:00:00Z",
       "sourceId": "cert-fr",
       "category": "Cybersécurité",
       "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
@@ -60,24 +78,6 @@
       "sourceId": "cnil",
       "category": "IA et données",
       "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
-    },
-    {
-      "id": "212a70c506d2ffcc",
-      "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
-      "url": "https://www.cnil.fr/fr/air2026",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "sourceId": "cnil",
-      "category": "IA et données",
-      "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
-    },
-    {
-      "id": "5fffd895f9463286",
-      "title": "Comment le pare-feu Cloudflare WAF aide à vous protéger contre Java4Shell (CVE-2026-114938)",
-      "url": "https://blog.cloudflare.com/fr-fr/java4shell-waf-protection/",
-      "publishedAt": "2026-11-24T02:33:40Z",
-      "sourceId": "cloudflare",
-      "category": "Cloud et réseaux",
-      "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
     }
   ]
 }
