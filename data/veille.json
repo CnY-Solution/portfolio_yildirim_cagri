@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-13T21:59:07Z",
+  "collectedAt": "2026-12-15T02:18:15Z",
   "sources": [
     {
       "id": "cert-fr",
       "name": "CERT-FR",
       "url": "https://cert.cyber.gouv.fr/alerte/",
-      "lastSuccessAt": "2026-12-13T21:59:07Z",
+      "lastSuccessAt": "2026-12-15T02:18:15Z",
       "status": "ok"
     },
     {
       "id": "cnil",
       "name": "CNIL",
       "url": "https://www.cnil.fr/fr/actualite",
-      "lastSuccessAt": "2026-12-13T21:59:07Z",
+      "lastSuccessAt": "2026-12-15T02:18:15Z",
       "status": "ok"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare — blog technique",
       "url": "https://blog.cloudflare.com/fr-fr/",
-      "lastSuccessAt": "2026-12-13T21:59:07Z",
+      "lastSuccessAt": "2026-12-15T02:18:15Z",
       "status": "ok"
     }
   ],
@@ -36,7 +36,7 @@
     },
     {
       "id": "183154b01cce3ecb",
-      "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+      "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
       "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
       "publishedAt": "2026-12-10T12:00:00Z",
       "sourceId": "cnil",
