@@ -1,44 +1,62 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-17T13:32:23Z",
+  "collectedAt": "2026-12-18T13:05:13Z",
   "sources": [
     {
       "id": "cert-fr",
       "name": "CERT-FR",
       "url": "https://cert.cyber.gouv.fr/alerte/",
-      "lastSuccessAt": "2026-12-17T13:32:23Z",
+      "lastSuccessAt": "2026-12-18T13:05:13Z",
       "status": "ok"
     },
     {
       "id": "cnil",
       "name": "CNIL",
       "url": "https://www.cnil.fr/fr/actualite",
-      "lastSuccessAt": "2026-12-17T13:32:23Z",
+      "lastSuccessAt": "2026-12-18T13:05:13Z",
       "status": "ok"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare — blog technique",
       "url": "https://blog.cloudflare.com/fr-fr/",
-      "lastSuccessAt": "2026-12-17T13:32:23Z",
+      "lastSuccessAt": "2026-12-18T13:05:13Z",
       "status": "ok"
     }
   ],
   "articles": [
     {
-      "id": "3dc8a199ea065009",
-      "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
-      "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
-      "publishedAt": "2026-12-11T12:00:00Z",
+      "id": "56f68701694a4695",
+      "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+      "url": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+      "publishedAt": "2026-12-18T12:00:00Z",
       "sourceId": "cnil",
       "category": "IA et données",
       "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
     },
     {
-      "id": "183154b01cce3ecb",
-      "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
-      "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
-      "publishedAt": "2026-12-10T12:00:00Z",
+      "id": "76da2405e29d0efa",
+      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "sourceId": "cert-fr",
+      "category": "Cybersécurité",
+      "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
+    },
+    {
+      "id": "55e607a0cea2cddd",
+      "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "sourceId": "cert-fr",
+      "category": "Cybersécurité",
+      "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
+    },
+    {
+      "id": "3dc8a199ea065009",
+      "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+      "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "publishedAt": "2026-12-11T12:00:00Z",
       "sourceId": "cnil",
       "category": "IA et données",
       "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
@@ -53,15 +71,6 @@
       "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
     },
     {
-      "id": "cb5048d610272e6a",
-      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "sourceId": "cert-fr",
-      "category": "Cybersécurité",
-      "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
-    },
-    {
       "id": "e1e9e046dc928694",
       "title": "Project Quantum Leap : Cloudflare passera intégralement au post-quantique en 2027",
       "url": "https://blog.cloudflare.com/fr-fr/project-quantum-leap/",
@@ -69,15 +78,6 @@
       "sourceId": "cloudflare",
       "category": "Cloud et réseaux",
       "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
-    },
-    {
-      "id": "1c428a7480d22b1b",
-      "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "sourceId": "cert-fr",
-      "category": "Cybersécurité",
-      "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
     }
   ]
 }
