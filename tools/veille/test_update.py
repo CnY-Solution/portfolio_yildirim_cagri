@@ -72,6 +72,27 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(len({article["url"] for article in articles}), 4)
         self.assertEqual(sum(article["sourceId"] == "test" for article in articles), 2)
 
+    def test_watch_keeps_one_card_for_each_new_source_and_eight_overall(self):
+        sources = json.loads(update.DEFAULT_SOURCES.read_text(encoding="utf-8"))
+        candidates = []
+        for source in sources:
+            candidates.extend({
+                "sourceId": source["id"],
+                "title": f"Publication {index}",
+                "url": f"https://{source['hosts'][0]}/test/{index}",
+                "publishedAt": update.iso(NOW - timedelta(hours=index)),
+                "category": source["category"],
+            } for index in range(3))
+
+        result = update.select_articles(candidates, sources, NOW)
+        self.assertEqual(len(result), 8)
+        self.assertEqual(
+            {source["id"]: sum(article["sourceId"] == source["id"] for article in result) for source in sources},
+            {"cert-fr": 2, "cnil": 2, "cloudflare": 2, "arcep": 1, "inria": 1},
+        )
+        self.assertTrue(all(article["title"] == "Publication 0" for article in result
+                            if article["sourceId"] in {"arcep", "inria"}))
+
     def test_keywords_exclude_irrelevant_publications(self):
         source = dict(SOURCE, keywords=["dns", " ia "])
         result = update.parse_feed(rss(item("one", "Une exposition"), item("two", "DNS sécurisé"), item("three", "Des agents IA publics")), source, NOW)

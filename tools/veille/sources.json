@@ -28,5 +28,27 @@
     "category": "Cloud et réseaux",
     "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux.",
     "keywords": ["réseau", "internet", "cloud", "sécurité", "securite", "ddos", "dns", "waf", "intelligence artificielle", " ia ", "agent", "vulnérab", "connect", "tls", "http", "infrastructure"]
+  },
+  {
+    "id": "arcep",
+    "name": "Arcep",
+    "url": "https://www.arcep.fr/actualites/suivre-actualite-regulation-arcep.html",
+    "feed": "https://www.arcep.fr/actualites/suivre-actualite-regulation-arcep/communiques-de-presse/rss.xml",
+    "hosts": ["arcep.fr", "www.arcep.fr"],
+    "category": "Cloud et réseaux",
+    "context": "Point de vigilance : suivre la couverture, la qualité de service et les évolutions de la régulation des réseaux en France.",
+    "keywords": ["réseau", "fibre", "haut débit", "mobile", "télécom", "fréquence", "internet", "connectivité", "5g"],
+    "maxArticles": 1
+  },
+  {
+    "id": "inria",
+    "name": "Inria",
+    "url": "https://www.inria.fr/fr",
+    "feed": "https://www.inria.fr/fr/rss/recherche/actualites",
+    "hosts": ["inria.fr", "www.inria.fr"],
+    "category": "IA et données",
+    "context": "Point de vigilance : suivre les travaux de recherche sur l’IA, les données et la sécurité des systèmes numériques.",
+    "keywords": ["intelligence artificielle", " ia ", "apprentissage automatique", "données", "cyber", "cryptograph", "cryptosyst", "post-quantique", "réseau", "systèmes embarqués", "objets connectés", " iot ", "cloud"],
+    "maxArticles": 1
   }
 ]

@@ -1,6 +1,6 @@
 # Veille technologique Astral
 
-Collecteur Python 3.11+ sans dépendance. Il consulte trois flux officiels en français et produit un petit instantané JSON consommé par la section `#/veille`.
+Collecteur Python 3.11+ sans dépendance. Il consulte cinq flux officiels en français et produit un petit instantané JSON consommé par la section `#/veille`.
 
 ```powershell
 python -B tools/veille/update.py
@@ -11,9 +11,9 @@ Le chemin de sortie local est `public/data/veille.json`. L'option `--output` per
 
 ## Sélection et dates
 
-Les sources sont définies dans `sources.json` : alertes du CERT-FR, actualités de la CNIL et blog technique francophone de Cloudflare. Les flux sont vérifiés directement ; aucune API de résumé ni proxy tiers n'intervient.
+Les sources définies dans `sources.json` sont les alertes du CERT-FR, les actualités de la CNIL, le blog technique francophone de Cloudflare, les communiqués de l’Arcep et les actualités de la recherche d’Inria. Le collecteur interroge directement les flux.
 
-La sélection retient les publications datées des trente derniers jours, avec une tolérance d'un jour pour les fuseaux des éditeurs. Elle conserve au plus six informations et deux par source, classées de la plus récente à la plus ancienne. Des mots-clés écartent les publications sans lien apparent avec la veille sur les sources généralistes. Il s'agit d'un choix automatique de sources et de thèmes, pas d'un classement universel des informations les plus importantes.
+La sélection retient les publications datées des trente derniers jours, avec une tolérance d'un jour pour les fuseaux des éditeurs. Elle conserve au plus huit informations classées de la plus récente à la plus ancienne. Le plafond est de deux articles par source, avec une limite d’un article pour l’Arcep et d’un article pour Inria. Des mots-clés filtrent les titres des flux généralistes.
 
 `publishedAt` reste la date donnée par l'éditeur. `collectedAt` est l'heure de collecte. `lastSuccessAt` suit chaque source séparément. Les titres restent ceux des sources ; `context` est un repère de lecture général, pas un résumé de l'article ni une analyse personnelle de Cagri. Les titres de plus de 280 caractères sont écartés afin de respecter le contrat du lecteur.
 

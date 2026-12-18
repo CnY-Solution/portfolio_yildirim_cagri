@@ -21,6 +21,7 @@ import xml.etree.ElementTree as ET
 UTC = timezone.utc
 MAX_BYTES = 2 * 1024 * 1024
 MAX_AGE = timedelta(days=30)
+MAX_ARTICLES = 8
 ATOM = "{http://www.w3.org/2005/Atom}"
 DEFAULT_SOURCES = Path(__file__).with_name("sources.json")
 
@@ -140,7 +141,7 @@ def parse_feed(payload: bytes, source: dict, now: datetime) -> list[dict]:
 
 
 def select_articles(articles: list[dict], sources: list[dict], now: datetime) -> list[dict]:
-    """Recent items, maximum two per source; source order breaks exact date ties."""
+    """Recent items within the configured source limits and the overall cap."""
     allowed = {source["id"]: source for source in sources}
     found: set[str] = set()
     counts: dict[str, int] = {}
@@ -154,7 +155,7 @@ def select_articles(articles: list[dict], sources: list[dict], now: datetime) ->
         timestamp = date(article.get("publishedAt"))
         url = safe_url(article.get("url", ""), source["hosts"])
         if (not timestamp or not now - MAX_AGE <= timestamp <= now + timedelta(days=1)
-                or not url or url in found or counts.get(source_id, 0) >= 2):
+                or not url or url in found or counts.get(source_id, 0) >= source.get("maxArticles", 2)):
             continue
         # Reconstruct saved articles: old metadata must not inject a new context or host.
         title = article.get("title")
@@ -168,7 +169,7 @@ def select_articles(articles: list[dict], sources: list[dict], now: datetime) ->
                          "category": category, "context": source["context"]})
         found.add(url)
         counts[source_id] = counts.get(source_id, 0) + 1
-        if len(selected) >= 6:
+        if len(selected) >= MAX_ARTICLES:
             break
     return selected
 
