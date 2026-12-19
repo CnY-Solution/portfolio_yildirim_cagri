@@ -1,44 +1,53 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-18T14:25:59Z",
+  "collectedAt": "2026-12-19T12:35:36Z",
   "sources": [
     {
       "id": "cert-fr",
       "name": "CERT-FR",
       "url": "https://cert.cyber.gouv.fr/alerte/",
-      "lastSuccessAt": "2026-12-18T14:25:59Z",
+      "lastSuccessAt": "2026-12-19T12:35:36Z",
       "status": "ok"
     },
     {
       "id": "cnil",
       "name": "CNIL",
       "url": "https://www.cnil.fr/fr/actualite",
-      "lastSuccessAt": "2026-12-18T14:25:59Z",
+      "lastSuccessAt": "2026-12-19T12:35:36Z",
       "status": "ok"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare — blog technique",
       "url": "https://blog.cloudflare.com/fr-fr/",
-      "lastSuccessAt": "2026-12-18T14:25:59Z",
+      "lastSuccessAt": "2026-12-19T12:35:36Z",
       "status": "ok"
     },
     {
       "id": "arcep",
       "name": "Arcep",
       "url": "https://www.arcep.fr/actualites/suivre-actualite-regulation-arcep.html",
-      "lastSuccessAt": "2026-12-18T14:25:59Z",
+      "lastSuccessAt": "2026-12-19T12:35:36Z",
       "status": "ok"
     },
     {
       "id": "inria",
       "name": "Inria",
       "url": "https://www.inria.fr/fr",
-      "lastSuccessAt": "2026-12-18T14:25:59Z",
+      "lastSuccessAt": "2026-12-19T12:35:36Z",
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "48c228454968f0fc",
+      "title": "Fibre optique",
+      "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/fibre-optique-181226.html",
+      "publishedAt": "2026-12-18T14:24:48Z",
+      "sourceId": "arcep",
+      "category": "Cloud et réseaux",
+      "context": "Point de vigilance : suivre la couverture, la qualité de service et les évolutions de la régulation des réseaux en France."
+    },
     {
       "id": "56f68701694a4695",
       "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
@@ -83,15 +92,6 @@
       "sourceId": "cnil",
       "category": "IA et données",
       "context": "Point de vigilance : comprendre les conséquences de ces évolutions sur les données personnelles et les usages numériques."
-    },
-    {
-      "id": "1f026ba6c5341645",
-      "title": "Marché du haut et du très haut débit fixe",
-      "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-101226.html",
-      "publishedAt": "2026-12-10T11:55:35Z",
-      "sourceId": "arcep",
-      "category": "Cloud et réseaux",
-      "context": "Point de vigilance : suivre la couverture, la qualité de service et les évolutions de la régulation des réseaux en France."
     },
     {
       "id": "d47ec8546c62bd80",
