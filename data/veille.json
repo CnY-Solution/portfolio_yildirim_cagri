@@ -1,44 +1,62 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-21T15:51:45Z",
+  "collectedAt": "2026-12-22T14:25:21Z",
   "sources": [
     {
       "id": "cert-fr",
       "name": "CERT-FR",
       "url": "https://cert.cyber.gouv.fr/alerte/",
-      "lastSuccessAt": "2026-12-21T15:51:45Z",
+      "lastSuccessAt": "2026-12-22T14:25:21Z",
       "status": "ok"
     },
     {
       "id": "cnil",
       "name": "CNIL",
       "url": "https://www.cnil.fr/fr/actualite",
-      "lastSuccessAt": "2026-12-21T15:51:45Z",
+      "lastSuccessAt": "2026-12-22T14:25:21Z",
       "status": "ok"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare — blog technique",
       "url": "https://blog.cloudflare.com/fr-fr/",
-      "lastSuccessAt": "2026-12-21T15:51:45Z",
+      "lastSuccessAt": "2026-12-22T14:25:21Z",
       "status": "ok"
     },
     {
       "id": "arcep",
       "name": "Arcep",
       "url": "https://www.arcep.fr/actualites/suivre-actualite-regulation-arcep.html",
-      "lastSuccessAt": "2026-12-21T15:51:45Z",
+      "lastSuccessAt": "2026-12-22T14:25:21Z",
       "status": "ok"
     },
     {
       "id": "inria",
       "name": "Inria",
       "url": "https://www.inria.fr/fr",
-      "lastSuccessAt": "2026-12-21T15:51:45Z",
+      "lastSuccessAt": "2026-12-22T14:25:21Z",
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "7b35561fc6808bd7",
+      "title": "QNETS (Quantum Network Steering) : piloter et sécuriser des réseaux quantiques sur la base des principes fondamentaux de la physique",
+      "url": "https://www.inria.fr/fr/qnets-quantum-network-steering-piloter-et-securiser-des-reseaux-quantiques-sur-la-base-des",
+      "publishedAt": "2026-12-22T08:36:47Z",
+      "sourceId": "inria",
+      "category": "IA et données",
+      "context": "Point de vigilance : suivre les travaux de recherche sur l’IA, les données et la sécurité des systèmes numériques."
+    },
+    {
+      "id": "e39d2cce3c3f8d12",
+      "title": "Une année en millisecondes : le rapport Cloudflare Radar Year in Review 2026",
+      "url": "https://blog.cloudflare.com/fr-fr/radar-2026-year-in-review/",
+      "publishedAt": "2026-12-22T03:24:56Z",
+      "sourceId": "cloudflare",
+      "category": "Cloud et réseaux",
+      "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
+    },
     {
       "id": "48c228454968f0fc",
       "title": "Fibre optique",
@@ -76,15 +94,6 @@
       "context": "Point de vigilance : repérer les systèmes concernés et consulter les mesures de protection recommandées par le CERT-FR."
     },
     {
-      "id": "191d949d37a7e0f9",
-      "title": "Protéger l’IoT et les systèmes embarqués par l'implémentation de cryptosystèmes post-quantiques robustes",
-      "url": "https://www.inria.fr/fr/proteger-liot-et-les-systemes-embarques-par-limplementation-de-cryptosystemes-post-quantiques",
-      "publishedAt": "2026-12-16T18:41:07Z",
-      "sourceId": "inria",
-      "category": "IA et données",
-      "context": "Point de vigilance : suivre les travaux de recherche sur l’IA, les données et la sécurité des systèmes numériques."
-    },
-    {
       "id": "3dc8a199ea065009",
       "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
       "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
@@ -98,15 +107,6 @@
       "title": "Le retrait forcé de 1.1.1.1 par Cloudflare en Belgique",
       "url": "https://blog.cloudflare.com/fr-fr/1111-withdrawal-from-belgium/",
       "publishedAt": "2026-12-10T11:25:22Z",
-      "sourceId": "cloudflare",
-      "category": "Cloud et réseaux",
-      "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
-    },
-    {
-      "id": "e1e9e046dc928694",
-      "title": "Project Quantum Leap : Cloudflare passera intégralement au post-quantique en 2027",
-      "url": "https://blog.cloudflare.com/fr-fr/project-quantum-leap/",
-      "publishedAt": "2026-12-09T02:54:13Z",
       "sourceId": "cloudflare",
       "category": "Cloud et réseaux",
       "context": "Point de vigilance : suivre l’évolution des infrastructures Internet et évaluer ce qu’elle change pour l’administration des systèmes et réseaux."
